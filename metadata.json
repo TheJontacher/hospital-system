@@ -1,0 +1,6 @@
+{
+  "name": "Sistema de Gestion Hospitalaria y Calidad de Software",
+  "description": "Aplicación de gestión hospitalaria (CRUD de pacientes, citas y expedientes) con un laboratorio interactivo y guía para el análisis estático y refactorización con SonarCloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
